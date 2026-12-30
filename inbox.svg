@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240">
+  <title>Zilquincy — game and web developer</title>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#343044"/></pattern>
+  </defs>
+  <rect width="960" height="240" rx="16" fill="#151421"/>
+  <rect width="960" height="240" rx="16" fill="url(#dots)"/>
+  <g font-family="Consolas,monospace">
+    <text x="46" y="68" font-size="17" letter-spacing="3" fill="#ff97a1">PLAYER 01</text>
+    <text x="42" y="138" font-size="70" font-weight="bold" fill="#fff2e5">zilquincy<tspan fill="#ff97a1">_</tspan></text>
+    <text x="46" y="185" font-size="21" fill="#c6bedb">Game &amp; web developer</text>
+    <rect x="555" y="56" width="360" height="144" fill="#080815"/>
+    <rect x="547" y="48" width="360" height="144" fill="#242136" stroke="#ff97a1" stroke-width="2"/>
+    <path fill="#ff97a1" d="M547 48h360v36H547z"/>
+    <text x="563" y="73" font-size="18" font-weight="bold" fill="#151421">INBOX                 DAY 07</text>
+    <path fill="#fff2e5" d="M570 117h48v32h-48z"/>
+    <path stroke="#242136" stroke-width="4" fill="none" d="M569 118l25 18 25-18"/>
+    <circle cx="617" cy="116" r="7" fill="#ff97a1"/>
+    <text x="640" y="129" font-size="18" fill="#c6bedb">1 new email</text>
+    <text x="640" y="157" font-size="21" font-weight="bold" fill="#fff2e5">From: Yourself</text>
+  </g>
+</svg>
